@@ -22,3 +22,12 @@ Breve explicación de qué hace el proyecto.
 - **Frameworks**: Django, React, etc.  
 - **Base de datos**: PostgreSQL, MongoDB.  
 - **Herramientas**: Docker, Git.  
+# Documentación del proyecto  
+
+📌 **Inicio**  
+- [[Introducción|Inicio/Introducción]]  
+- [[Instalación|Inicio/Instalación]]  
+
+🔧 **Guías**  
+- [[Uso básico|Guías/Uso-Básico]]  
+- [[API|Guías/API]]  
